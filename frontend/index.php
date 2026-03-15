@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Edu Bridge - Home</title>
+    <meta name="description" content="Contact EduBridge — questions about schools, bursaries, or support">
+    <!-- Google Fonts & UI libraries to match the main site -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/navbar.css">
+</head>
+<body>
+
+<?php include __DIR__ . '/partials/navbar.php'; ?>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background: linear-gradient(135deg, rgba(17, 42, 102, 0.7) 0%, rgba(30, 91, 168, 0.7) 100%), url('gallery/student2.jpg') center/cover no-repeat;">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>
+                    Uganda Education 
+                    <span>Bridge</span>
+                </h1>
+                <p class="hero-description">
+                    Discover the perfect school for your child. From kindergarten to university, 
+                    we connect students with Uganda's finest educational institutions.
+                </p>
+                <div class="hero-buttons">
+                    <a href="schools.php" class="btn btn-primary">
+                        Get Started <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#" class="btn btn-outline-light">
+                        Watch Video <i class="fas fa-play"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Quick Access Section -->
+        <section class="quick-access">
+            <div class="section-header">
+                <h2>Find Your <span>Path</span></h2>
+            </div>
+            <div class="quick-grid">
+                <div class="quick-card">
+                    <h3>Kindergarten</h3>
+                    <p>Ages 3-5 • 50+ Schools</p>
+                </div>
+                <div class="quick-card">
+                    <h3>Tahfidh</h3>
+                    <p>Islamic Studies • 5+ Schools</p>
+                </div>
+                <div class="quick-card">
+                    <h3>Primary</h3>
+                    <p>Grade 1-6 • 120+ Schools</p>
+                </div>
+                <div class="quick-card">
+                    <h3>Secondary</h3>
+                    <p>Form 1-4 • 85+ Schools</p>
+                </div>
+                <div class="quick-card">
+                    <h3>Technical</h3>
+                    <p>Vocational • 30+ Institutes</p>
+                </div>
+                <div class="quick-card">
+                    <h3>University</h3>
+                    <p>Bachelor's+ • 25+ Universities</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Schools -->
+        <section class="featured-schools">
+            <div class="section-header">
+                <p class="section-subtitle">Featured Institutions</p>
+                <h2>Top <span>Schools</span> 2025</h2>
+            </div>
+            <div class="schools-slider">
+                <div class="school-card">
+                    <div class="school-image">
+                        <img src="gallery/kid.jpg" alt="Sunshine Academy">
+                        <span class="school-badge">Featured</span>
+                    </div>
+                    <div class="school-content">
+                        <p class="school-category">Kindergarten & Primary</p>
+                        <h3 class="school-title">Sunshine Academy</h3>
+                        <p class="school-location">
+                            <i class="fas fa-map-marker-alt"></i> Kampala, Uganda
+                        </p>
+                        <div class="school-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-count">(4.8 • 120 reviews)</span>
+                        </div>
+                        <a href="schools.php" class="school-link">
+                            View Details <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="school-card">
+                    <div class="school-image">
+                        <img src="gallery/sec 2.jpg" alt="Greenfield High">
+                        <span class="school-badge">Top Rated</span>
+                    </div>
+                    <div class="school-content">
+                        <p class="school-category">Secondary School</p>
+                        <h3 class="school-title">Greenfield High</h3>
+                        <p class="school-location">
+                            <i class="fas fa-map-marker-alt"></i> Jinja, Uganda
+                        </p>
+                        <div class="school-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-count">(5.0 • 200 reviews)</span>
+                        </div>
+                        <a href="schools.php" class="school-link">
+                            View Details <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="school-card">
+                    <div class="school-image">
+                        <img src="gallery/tec 1.jpg" alt="Kampala Tech Institute">
+                        <span class="school-badge">Technical</span>
+                    </div>
+                    <div class="school-content">
+                        <p class="school-category">Technical College</p>
+                        <h3 class="school-title">Kampala Tech Institute</h3>
+                        <p class="school-location">
+                            <i class="fas fa-map-marker-alt"></i> Kampala, Uganda
+                        </p>
+                        <div class="school-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-count">(4.7 • 85 reviews)</span>
+                        </div>
+                        <a href="schools.php" class="school-link">
+                            View Details <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events & Jobs -->
+        <section class="events-jobs">
+            <div class="section-header">
+                <h2><span>Events</span></h2>
+                <p>Explore educational events</p>
+            </div>
+            
+            <!-- Events Grid -->
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-image">
+                        <img src="gallery/student1.jpg" alt="Open Day - Sunshine Academy">
+                    </div>
+                    <div class="event-date">
+                        <div class="event-day">15</div>
+                        <div class="event-month">APR</div>
+                    </div>
+                    <h3 class="event-title">Open Day - Sunshine Academy</h3>
+                    <div class="event-details">
+                        <p><i class="fas fa-clock"></i> 10:00 AM - 2:00 PM</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Main Campus, Kampala</p>
+                    </div>
+                    <a href="activities.php" class="event-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-image">
+                        <img src="gallery/student3.jpg" alt="STEM Workshop for Kids">
+                    </div>
+                    <div class="event-date">
+                        <div class="event-day">20</div>
+                        <div class="event-month">APR</div>
+                    </div>
+                    <h3 class="event-title">STEM Workshop for Kids</h3>
+                    <div class="event-details">
+                        <p><i class="fas fa-clock"></i> 9:00 AM - 12:00 PM</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Science Lab, Kampala</p>
+                    </div>
+                    <a href="activities.php" class="event-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-image">
+                        <img src="gallery/uni 1.jpg" alt="University Fair 2025">
+                    </div>
+                    <div class="event-date">
+                        <div class="event-day">25</div>
+                        <div class="event-month">APR</div>
+                    </div>
+                    <h3 class="event-title">University Fair 2025</h3>
+                    <div class="event-details">
+                        <p><i class="fas fa-clock"></i> 11:00 AM - 4:00 PM</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Convention Center, Kampala</p>
+                    </div>
+                    <a href="activities.php" class="event-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Jobs -->
+        <section class="events-jobs">
+            <div class="section-header">
+                <h2><span>Job Openings</span></h2>
+                <p>Explore educational career opportunities</p>
+            </div>
+            <div class="jobs-grid">
+                <div class="job-card">
+                    <div class="job-image">
+                        <img src="gallery/math 1.jpg" alt="Mathematics Teacher">
+                    </div>
+                    <h3 class="job-title">Mathematics Teacher</h3>
+                    <p class="job-company"><i class="fas fa-school"></i> Greenfield High</p>
+                    <div class="job-details">
+                        <p><span class="job-type">Full-time</span></p>
+                        <p><i class="fas fa-calendar-alt"></i> Deadline: May 30</p>
+                    </div>
+                    <a href="activities.php" class="job-link">View Job <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-image">
+                        <img src="gallery/kid.jpg" alt="School Counselor">
+                    </div>
+                    <h3 class="job-title">School Counselor</h3>
+                    <p class="job-company"><i class="fas fa-school"></i> Sunshine Academy</p>
+                    <div class="job-details">
+                        <p><span class="job-type">Full-time</span></p>
+                        <p><i class="fas fa-calendar-alt"></i> Deadline: June 15</p>
+                    </div>
+                    <a href="activities.php" class="job-link">View Job <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-image">
+                        <img src="gallery/it 1.jpg" alt="IT Support Specialist">
+                    </div>
+                    <h3 class="job-title">IT Support Specialist</h3>
+                    <p class="job-company"><i class="fas fa-school"></i> Tech Institute</p>
+                    <div class="job-details">
+                        <p><span class="job-type">Contract</span></p>
+                        <p><i class="fas fa-calendar-alt"></i> Deadline: May 20</p>
+                    </div>
+                    <a href="activities.php" class="job-link">View Job <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Partners Section -->
+        <section class="partners">
+            <div class="section-header">
+                <p class="section-subtitle">Our Partners</p>
+                <h3>Trusted by <span>Leading</span> Organizations</h3>
+            </div>
+            
+            <!-- Partners Carousel -->
+            <div id="partnersCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+                <!-- Carousel Indicators -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#partnersCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#partnersCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#partnersCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+
+                <!-- Carousel Inner -->
+                <div class="carousel-inner">
+                <!-- Continuous marquee only -->
+                <div class="marquee-container">
+                    <div class="marquee">
+                        <div class="marquee-content">
+                            <div class="marquee-item">
+                                <img src="gallery/logo2.png" alt="logo2" class="sponsor-logo">
+                            </div>
+                            <div class="marquee-item">
+                                <img src="gallery/logo.jpeg" alt="logo" class="sponsor-logo">
+                            </div>
+                            <!-- Duplicated for seamless loop -->
+                            <div class="marquee-item">
+                                <img src="gallery/logo2.png" alt="logo2" class="sponsor-logo">
+                            </div>
+                            <div class="marquee-item">
+                                <img src="gallery/logo.jpeg" alt="logo" class="sponsor-logo">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+
+                <!-- Carousel Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#partnersCarousel" data-bs-slide="prev" aria-label="Previous slide">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#partnersCarousel" data-bs-slide="next" aria-label="Next slide">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <div class="testimonials-container">
+                <div class="section-header">
+                    <p class="section-subtitle">Testimonials</p>
+                    <h2">What <span>Parents & Students</span> Say</h2>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "edubridge helped us find the perfect school for our daughter. The detailed information and
+                            reviews made our decision easy. She's now thriving at Sunshine Academy!"
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4>Mary Wanjiku</h4>
+                                <p>Parent, Kampala</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Thanks to eduHUB, I discovered the technical institute that perfectly matched my career
+                            goals. The past papers and resources were invaluable for my exams."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4>James Odhiambo</h4>
+                                <p>Student, Jinja</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "As a teacher, I found the job opportunities section incredibly helpful. I landed my dream
+                            position at Greenfield High through this platform."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4>Sarah Chebet</h4>
+                                <p>Teacher, Mbarara</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+                 <section class="cta-section">
+                <div
+                style="background: linear-gradient(135deg, var(--gold), gold); border-radius: 30px; padding: 40px; margin: 50px 0; text-align: center; color: var(gold);">
+                <h3 style="font-size: 2rem; font-weight: 800; margin-bottom: 20px;">Ready to Start Your Journey?</h3>
+                <p style="font-size: 1.2rem; margin-bottom: 30px;">Join thousands of students and parents who have found their perfect educational path through eduHUB.
+                </p>
+                <a href="schools.php" class="cta-button">
+                    Explore Schools Now <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            </section>
+
+    <!-- Footer -->
+    <?php include __DIR__ . '/partials/footer.php'; ?>
+    <?php if (false) { ?>
+    <?php } ?>
+
+     <script>
+        // Create floating particles
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            for (let i = 0; i < 20; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                const size = Math.random() * 100 + 50;
+                particle.style.width = size + 'px';
+                particle.style.height = size + 'px';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                particle.style.animationDelay = (Math.random() * 5) + 's';
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.style.background = 'rgba(10, 44, 78, 0.98)';
+            } else {
+                nav.style.background = 'rgba(10, 44, 78, 0.95)';
+            }
+        });
+
+        // Initialize particles
+        createParticles();
+
+        // Counter animation for stats
+        function animateStats() {
+            const stats = document.querySelectorAll('.stat-number');
+            stats.forEach(stat => {
+                const target = parseInt(stat.innerText.replace('+', '').replace('K', '000'));
+                let current = 0;
+                const increment = target / 50;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        stat.innerText = stat.innerText.includes('+') ? target + '+' : target + '+';
+                        clearInterval(timer);
+                    } else {
+                        stat.innerText = Math.floor(current) + '+';
+                    }
+                }, 30);
+            });
+        }
+
+        // Intersection Observer for animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        });
+
+        document.querySelectorAll('.quick-card, .school-card, .ej-card, .testimonial-card').forEach(el => {
+            el.style.opacity = 0;
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s';
+            observer.observe(el);
+        });
+
+        // Run stats animation when hero section is in view
+        const heroObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateStats();
+                }
+            });
+        });
+
+        heroObserver.observe(document.querySelector('.hero-stats'));
+
+        // ===== ENHANCED CTA Section Interactivity =====
+        (function() {
+            const ctaButton = document.querySelector('.cta-button');
+            const ctaSection = document.querySelector('.cta-section');
+            
+            // Analytics tracking
+            let ctaStats = {
+                clicks: 0,
+                clickTimes: [],
+                lastClick: null
+            };
+
+            // Prevent double clicks
+            let clickDebounce = false;
+
+            if (ctaButton) {
+                // Add tooltip
+                const tooltip = document.createElement('div');
+                tooltip.className = 'button-tooltip';
+                tooltip.textContent = 'Browse all available schools';
+                ctaButton.style.position = 'relative';
+                ctaButton.appendChild(tooltip);
+
+                // Enhanced click tracking
+                ctaButton.addEventListener('click', function(e) {
+                    // Prevent double-click spam
+                    if (clickDebounce) return;
+                    clickDebounce = true;
+                    setTimeout(() => { clickDebounce = false; }, 1000);
+
+                    const now = new Date();
+                    ctaStats.clicks++;
+                    ctaStats.lastClick = now;
+                    ctaStats.clickTimes.push(now.getTime());
+                    
+                    // Add ripple effect
+                    const ripple = document.createElement('span');
+                    ripple.className = 'ripple';
+                    const rect = this.getBoundingClientRect();
+                    const size = Math.max(rect.width, rect.height);
+                    const x = e.clientX - rect.left - size / 2;
+                    const y = e.clientY - rect.top - size / 2;
+                    
+                    ripple.style.width = ripple.style.height = size + 'px';
+                    ripple.style.left = x + 'px';
+                    ripple.style.top = y + 'px';
+                    
+                    this.appendChild(ripple);
+                    setTimeout(() => ripple.remove(), 600);
+                    
+                    // Log analytics
+                    console.log(`✨ CTA Explore Schools clicked`);
+                    console.log(`📊 Total clicks: ${ctaStats.clicks}`);
+                    console.log(`⏱️ Last clicked: ${now.toLocaleTimeString()}`);
+                    
+                    // Add brief visual feedback
+                    this.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        this.style.transform = 'scale(1)';
+                    }, 100);
+
+                    // Loading state
+                    const originalText = this.textContent;
+                    this.classList.add('cta-btn-loading');
+                    this.textContent = '⏳ Loading...';
+
+                    // Simulate processing before navigation
+                    setTimeout(() => {
+                        this.classList.remove('cta-btn-loading');
+                        this.textContent = originalText;
+                        window.location.href = 'schools.php';
+                    }, 600);
+                });
+
+                // Enhanced hover effects
+                ctaButton.addEventListener('mouseenter', function() {
+                    this.style.transition = 'all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1)';
+                    this.style.transform = 'translateY(-3px)';
+                    this.style.boxShadow = '0 12px 28px rgba(255, 122, 24, 0.4)';
+                    
+                    // Show tooltip
+                    const tip = this.querySelector('.button-tooltip');
+                    if (tip) tip.classList.add('show');
+                });
+
+                ctaButton.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                    this.style.boxShadow = 'none';
+                    
+                    // Hide tooltip
+                    const tip = this.querySelector('.button-tooltip');
+                    if (tip) tip.classList.remove('show');
+                });
+
+                // Focus state for accessibility
+                ctaButton.addEventListener('focus', function() {
+                    this.style.outline = '2px solid rgba(255, 122, 24, 0.8)';
+                    this.style.outlineOffset = '2px';
+                    this.style.boxShadow = '0 0 15px rgba(255, 122, 24, 0.5)';
+                });
+
+                ctaButton.addEventListener('blur', function() {
+                    this.style.outline = 'none';
+                    this.style.boxShadow = 'none';
+                });
+
+                // Keyboard accessibility - Enhanced
+                ctaButton.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        this.click();
+                    }
+                });
+            }
+
+            // CTA Section scroll animation
+            if (ctaSection) {
+                const ctaObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                            
+                            // Animate title and description
+                            const title = entry.target.querySelector('.cta-title');
+                            const desc = entry.target.querySelector('.cta-description');
+                            
+                            if (title) {
+                                title.style.animation = 'fadeInUp 0.8s ease forwards';
+                            }
+                            if (desc) {
+                                desc.style.animation = 'fadeInUp 1s ease 0.2s forwards';
+                                desc.style.opacity = '0';
+                            }
+                            if (ctaButton) {
+                                ctaButton.style.animation = 'slideIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.4s forwards';
+                                ctaButton.style.opacity = '0';
+                            }
+                        }
+                    });
+                }, { threshold: 0.3 });
+                
+                ctaObserver.observe(ctaSection);
+            }
+
+            // Expose stats to window for debugging
+            window.ctaStats = ctaStats;
+        })();
+
+        // ===== Testimonial Card Enhancement =====
+        (function() {
+            const testimonialCards = document.querySelectorAll('.testimonial-card');
+            
+            testimonialCards.forEach((card, index) => {
+                // Staggered fade-in animation
+                const testimonialObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            setTimeout(() => {
+                                entry.target.style.animation = `fadeInUp 0.8s ease forwards`;
+                            }, index * 150);
+                        }
+                    });
+                }, { threshold: 0.2 });
+                
+                testimonialObserver.observe(card);
+                
+                // Add hover effect tracking
+                card.addEventListener('mouseenter', function() {
+                    console.log('Testimonial hover - Author: ' + this.querySelector('.author-info h4').textContent);
+                    this.style.transform = 'translateY(-8px)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+
+                // Author image gradient animation
+                const authorImage = card.querySelector('.author-image');
+                if (authorImage) {
+                    authorImage.addEventListener('mouseenter', function() {
+                        this.style.animation = 'pulse 0.6s ease-in-out';
+                    });
+                }
+            });
+        })();
+
+        // Add CSS animations dynamically if not already in styles
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fadeInUp {
+                from {
+                    opacity: 0;
+                    transform: translateY(20px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+            @keyframes pulse {
+                0%, 100% {
+                    transform: scale(1);
+                }
+                50% {
+                    transform: scale(1.1);
+                }
+            }
+
+            @keyframes ripple {
+                from {
+                    opacity: 1;
+                    transform: scale(0);
+                }
+                to {
+                    opacity: 0;
+                    transform: scale(1);
+                }
+            }
+
+            @keyframes slideIn {
+                from {
+                    transform: translateX(-20px);
+                    opacity: 0;
+                }
+                to {
+                    transform: translateX(0);
+                    opacity: 1;
+                }
+            }
+
+            @keyframes glow {
+                0%, 100% {
+                    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+                }
+                50% {
+                    box-shadow: 0 0 20px rgba(255, 122, 24, 0.8);
+                }
+            }
+
+            .button-tooltip {
+                position: absolute;
+                background: rgba(0, 0, 0, 0.9);
+                color: white;
+                padding: 8px 12px;
+                border-radius: 6px;
+                font-size: 12px;
+                white-space: nowrap;
+                bottom: 100%;
+                left: 50%;
+                transform: translateX(-50%) translateY(-10px);
+                opacity: 0;
+                pointer-events: none;
+                transition: all 0.3s ease;
+                z-index: 1000;
+            }
+
+            .button-tooltip.show {
+                opacity: 1;
+                transform: translateX(-50%) translateY(0);
+            }
+
+            .cta-button .ripple {
+                position: absolute;
+                border-radius: 50%;
+                background: rgba(255, 255, 255, 0.7);
+                transform: scale(0);
+                animation: ripple 0.6s ease-out;
+                pointer-events: none;
+            }
+
+            .cta-btn-loading {
+                pointer-events: none;
+                opacity: 0.7;
+            }
+
+            .cta-button {
+                position: relative;
+                overflow: hidden;
+                transition: all 0.3s ease;
+            }
+
+            .cta-button:hover {
+                box-shadow: 0 8px 24px rgba(255, 122, 24, 0.3);
+            }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+
+    <!-- Bootstrap JS (required for navbar collapse on mobile) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS (Animate On Scroll) Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            easing: 'ease-out-cubic'
+        });
+    </script>
+    <script src="js/section-interactivity.js"></script>
+    <script src="js/script.js"></script>
+    <script src='https://cdn.jotfor.ms/agent/embedjs/019cc2d1b9e77d99aa80384ffe64c9487eff/embed.js'></script>
+</body>
+</html>
